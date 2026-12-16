@@ -35,7 +35,7 @@ reporte/      reporte final (GitHub Pages)
 4. Antes de trabajar en un notebook, avisar en el chat del equipo para no editar el mismo archivo al mismo tiempo.
 
 ## Avance
-- [x] Verificar el dataset (`notebooks/verificacion_dataset.ipynb`): 140 controles sin apnea, el proyecto es viable. Ver `resultados/`.
+- [x] Verificar el dataset (`notebooks/01_verificacion_dataset.ipynb`): 140 controles sin apnea, el proyecto es viable. Ver `resultados/`.
 - [ ] Extraer características (EEG, pulso y oxígeno) de ~290 personas
 - [ ] Modelo de edad cerebral (regresión)
 - [ ] Clasificación
